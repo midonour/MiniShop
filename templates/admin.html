@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>MiniShop | Admin Dashboard</title>
+</head>
+<body>
+    <nav class="bg-gray-800 p-4">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="/" class="text-white text-lg font-bold">MiniShop</a>
+            <div class="flex space-x-4 items-center text-gray-300">
+                <a href="/orders" class="text-gray-300 hover:text-white px-3">Orders</a>
+                <a href="/cart" class="text-gray-300 hover:text-white px-3">Cart</a>
+                <a href="/profile" class="text-gray-300 hover:text-white px-3">Profile</a>
+            </div>
+            <div>
+                <a href="/logout" class="text-gray-300 hover:text-white px-3">Logout</a>
+            </div>
+        </div>
+    </nav>
+    <h1>Admin Dashboard</h1>
+    <section >
+        <h2 class="text-2xl font-bold text-gray-200 mb-4">Users Management</h2>
+        <table class="min-w-full bg-white shadow-md rounded-lg overflow-hidden mb-6 text-center text-gray-700 border border-gray-300 ">
+            <thead>
+                <tr>
+                    <th class="py-2">ID</th>
+                    <th class="py-2">Username</th>
+                    <th class="py-2">Role</th>
+                    <th class="py-2">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Example User Row -->
+                <tr>
+                    <td class="py-2">1</td>
+                    <td class="py-2">john_doe</td>
+                    <td class="py-2">user</td>
+                    <td class="py-2">
+                        <button class="bg-red-500 text-white px-4 py-2 rounded hover:bg-red-600">Delete</button>
+                        <button class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">Edit</button>
+                    </td>
+                </tr>
+                <!-- Add more user rows as needed -->
+            </tbody>
+        </table>
+        <h2 class="text-2xl font-bold text-gray-200 mb-4">Products Management</h2>
+        <div class="mb-4">
+            <h3 class="text-lg font-bold text-gray-200 mb-2">Add New Product</h3>
+            <form class="flex space-x-4">
+                <input type="text" placeholder="Product Name" class="px-4 py-2 border border-gray-300 rounded w-full">
+                <input type="number" placeholder="Price" class="px-4 py-2 border border-gray-300 rounded w-full">
+                <input type="text" placeholder="Image URL" class="px-4 py-2 border border-gray-300 rounded w-full">
+                <textarea placeholder="Description" class="px-4 py-2 border border-gray-300 rounded w-full"></textarea>
+                <button type="submit" class="bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600">Add Product</button>
+            </form>
+        </div>
+
+        <table class="min-w-full bg-white shadow-md rounded-lg overflow-hidden mb-6 text-center text-gray-700 border border-gray-300 ">
+            <thead>
+                <tr>
+                    <th class="py-2">ID</th>
+                    <th class="py-2">Name </th>
+                    <th class="py-2">Price</th>
+                    <th class="py-2">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Example Product Row -->
+                <tr>
+                    <td class="py-2">1</td>
+                    <td class="py-2">Product Name</td>
+                    <td class="py-2">$19.99</td>
+                    <td class="py-2">
+                        <button class="bg-red-500 text-white px-4 py-2 rounded hover:bg-red-600">Delete</button>
+                        <button class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">Edit</button>
+                    </td>
+                </tr>
+                <!-- Add more product rows as needed -->
+            </tbody>
+        </table>
+            
+    </section>
+
+</body>
+</html>

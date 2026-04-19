@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MiniShop | Home Page</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <nav class="bg-gray-800 p-4">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="/" class="text-white text-lg font-bold">MiniShop</a>
+            <div class="flex space-x-4 items-center text-gray-300">
+                <a href="/orders" class="text-gray-300 hover:text-white px-3">Orders</a>
+                <a href="/cart" class="text-gray-300 hover:text-white px-3">Cart</a>
+                {% if session['role'] == 'admin' %}
+                <a href="/admin/dashboard" class="text-gray-300 hover:text-white px-3">Admin</a>
+                {% endif %}
+                <a href="/profile" class="text-gray-300 hover:text-white px-3">Profile</a>
+            </div>
+            <div>
+                <a href="/logout" class="text-gray-300 hover:text-white px-3">Logout</a>
+            </div>
+        </div>
+    </nav>
+    <section class="container mx-auto text-white bg-gray-700 items-center p-6 text-center">
+        <h1 class="text-3xl font-bold mb-4 text-gray-200">Welcome, {{ username }}!</h1>
+        <p class="text-gray-300">This is the MiniShop. Explore our products and enjoy shopping!</p>
+    </section>
+    <section class="container mx-auto bg-gray-600 p-6">
+        <h2 class="text-2xl font-bold text-gray-200 mb-4">Featured Products</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Example Product Card -->
+            <div class="bg-gray-300 shadow-md rounded-lg p-4">
+                <img src="https://" alt="Product Image" class="w-full h-48 object-cover mb-4">
+                <h3 class="text-lg font-bold">Product Name</h3>
+                <p class="text-gray-700">$19.99</p>
+                <button class="mt-4 bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">Add to Cart</button>
+            </div>
+            <!-- Add more product cards as needed -->
+             <div class="bg-gray-300 shadow-md rounded-lg p-4">
+                <img src="https://" alt="Product Image" class="w-full h-48 object-cover mb-4">
+                <h3 class="text-lg font-bold">Product Name</h3>
+                <p class="text-gray-700">$29.99</p>
+                <button class="mt-4 bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">Add to Cart</button>
+             </div>
+             <div class="bg-gray-300 shadow-md rounded-lg p-4">
+                <img src="https://" alt="Product Image" class="w-full h-48 object-cover mb-4">
+                <h3 class="text-lg font-bold">Product Name</h3>
+                <p class="text-gray-700">$39.99</p>
+                <button class="mt-4 bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">Add to Cart</button>
+             </div>
+             <div class="bg-gray-300 shadow-md rounded-lg p-4">
+                <img src="https://" alt="Product Image" class="w-full h-48 object-cover mb-4">
+                <h3 class="text-lg font-bold">Product Name</h3>
+                <p class="text-gray-700">$49.99</p>
+                <button class="mt-4 bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">Add to Cart</button>
+             </div>
+        </div>
+</body>
+</html>
